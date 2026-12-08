@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "jomaxx_essentials",
+  "version": "${version}",
+  "name": "Jomaxx Essentials",
+  "description": "Client-side visual and quality-of-life settings.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.jomaxx.essentials.JomaxxEssentials"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
